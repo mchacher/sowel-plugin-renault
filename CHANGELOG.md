@@ -2,6 +2,14 @@
 
 All notable changes to this plugin. Versions follow semver; the registry in `mchacher/sowel` carries the SHA256 of each released tarball.
 
+## v0.3.0
+
+**The car's own charging power** — #8, core spec 194.
+
+- Each car now publishes `charge_power` (W), read from the car's `chargingInstantaneousPower`. Sowel compares it with each charger's power to tell two cars charging at once on two chargers apart.
+- Renault sends kW on some models and W on others: a value under 100 is read as kW. A model that never sends the power leaves the point empty.
+- Needs Sowel 1.79.0 or later for the point to bind as the contract's `charge_power`; on an older core it is published and stays unused.
+
 ## v0.2.1
 
 **Fix: a plugged car no longer reads unplugged when its charge flap is open** — #5.
