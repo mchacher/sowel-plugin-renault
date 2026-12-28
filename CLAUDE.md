@@ -23,7 +23,7 @@ The core repo is expected as a sibling directory (`../sowel`).
 
 ## Non-negotiable rules
 
-- **Publish the core contract, by category.** Every point a car exposes that the contract defines carries its `ev_*` category; everything else (fuel, climate, tyre pressures, raw codes) is `generic`. A missing concept is a core issue, never a workaround here.
+- **Publish the core contract, by category.** Every point a car exposes that the contract defines carries the category it gives (`ev_*`, or a shared one such as `battery_level` and `wake`, core spec 271); everything else (fuel, climate, tyre pressures, raw codes) is `generic`. A missing concept is a core issue, never a workaround here.
 - **Secrets.** The password and the Gigya login token live in settings (`password` type) and nowhere else: never logged, at any level, in whole or in part; never in a fixture, a test or an issue. Prefer storing the long-lived login token over re-sending the password.
 - **No coordinates.** The car's position is read only to compute `at_home` against the home location; latitude and longitude are never published, logged or stored.
 - **No VIN in logs or fixtures.** Use the model label and the last four characters.

@@ -7,7 +7,7 @@
   "icon": "Car",
   "repo": "mchacher/sowel-plugin-renault",
   "author": "mchacher",
-  "sowelVersion": ">=1.73.0",
+  "sowelVersion": ">=1.110.0",
   "settings": [
     {
       "key": "email",

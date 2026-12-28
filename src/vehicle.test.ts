@@ -101,7 +101,7 @@ describe("Vehicle declaration", () => {
     const { vehicle } = setup();
     const d = vehicle.discovered();
     expect(Object.fromEntries(d.data.map((x) => [x.key, x.category]))).toEqual({
-      battery_level: "ev_battery_level",
+      battery_level: "battery_level",
       range: "ev_range",
       plugged: "ev_plugged",
       charging_state: "ev_charging_state",
@@ -114,7 +114,7 @@ describe("Vehicle declaration", () => {
       charge_limit: "ev_charge_limit",
     });
     expect(Object.fromEntries(d.orders.map((x) => [x.key, x.category]))).toEqual({
-      wake: "ev_wake",
+      wake: "wake",
       refresh: "ev_refresh",
       charge_limit: "set_ev_charge_limit",
     });

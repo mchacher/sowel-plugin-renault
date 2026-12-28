@@ -14,7 +14,7 @@ The password is sent once; the plugin then keeps Renault's long-lived login toke
 
 | Point                         | Category            | Notes                                             |
 | ----------------------------- | ------------------- | ------------------------------------------------- |
-| `battery_level`               | `ev_battery_level`  | %                                                 |
+| `battery_level`               | `battery_level`     | %                                                 |
 | `range`                       | `ev_range`          | electric range, km                                |
 | `plugged`                     | `ev_plugged`        |                                                   |
 | `charging_state`              | `ev_charging_state` | unplugged, idle, scheduled, waiting, charging…    |
