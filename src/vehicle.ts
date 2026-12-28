@@ -109,7 +109,7 @@ export class Vehicle {
   /** The device as the core sees it, from the model and what was refused. */
   discovered(): DiscoveredDevice {
     const data: DiscoveredData[] = [
-      { key: "battery_level", type: "number", category: "ev_battery_level", unit: "%" },
+      { key: "battery_level", type: "number", category: "battery_level", unit: "%" },
       { key: "range", type: "number", category: "ev_range", unit: "km" },
       { key: "plugged", type: "boolean", category: "ev_plugged" },
       {
@@ -136,7 +136,7 @@ export class Vehicle {
       data.push({ key: "charge_limit", type: "number", category: "ev_charge_limit", unit: "%" });
 
     const orders: DiscoveredOrder[] = [
-      { key: "wake", type: "boolean", category: "ev_wake" },
+      { key: "wake", type: "boolean", category: "wake" },
       // Core spec 184: read the latest report now (one request, never wakes the car).
       { key: "refresh", type: "boolean", category: "ev_refresh" },
     ];
