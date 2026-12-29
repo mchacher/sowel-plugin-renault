@@ -2,6 +2,12 @@
 
 All notable changes to this plugin. Versions follow semver; the registry in `mchacher/sowel` carries the SHA256 of each released tarball.
 
+## v0.4.0
+
+**The categories of Sowel 1.110.0** (core spec 271), which this version therefore requires.
+
+- The car's battery level is published as `battery_level` and its wake order as `wake`. Keys do not change: the equipments you already have keep their links.
+
 ## v0.3.0
 
 **The car's own charging power** — #8, core spec 194.
